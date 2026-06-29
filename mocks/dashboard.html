@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Översikt • Jobbmagnet</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>9:41</span><span class="right"><span>••••</span><span>📶</span><span class="dot"></span></span></div>
+
+  <div class="appbar">
+    <a class="brand-mark" href="dashboard.html">
+      <span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4v7a3 3 0 0 0 6 0V4h4v7a7 7 0 0 1-14 0V4Z" fill="currentColor"/></svg></span>
+      <span class="name">Jobbmagnet</span>
+    </a>
+    <div style="flex:1"></div>
+    <a class="iconbtn" href="#" aria-label="Notiser">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
+    </a>
+    <a class="iconbtn" href="profiles.html" aria-label="Profil">
+      <span class="avatar">EL</span>
+    </a>
+  </div>
+
+  <div class="scroll container">
+    <div class="greet-card">
+      <div class="hello">God morgon, Erik</div>
+      <h2>3 nya matchande jobb idag</h2>
+      <div class="stat-row">
+        <div class="stat"><div class="v">7</div><div class="l">Ansökningar</div></div>
+        <div class="stat"><div class="v">2</div><div class="l">Pågår nu</div></div>
+        <div class="stat"><div class="v">128</div><div class="l">Visade</div></div>
+      </div>
+    </div>
+
+    <a class="btn btn-primary mt-16" href="jobs.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      Sök jobb
+    </a>
+
+    <div class="section-title">Fortsätter för dig</div>
+    <div class="list">
+      <a class="card" href="job-detail.html">
+        <div class="card-row">
+          <div class="logo-square green">SP</div>
+          <div style="flex:1">
+            <strong>Frontendutvecklare</strong>
+            <div class="tiny">Spotify • Stockholm • Heltid</div>
+          </div>
+          <span class="chip brand">Ny</span>
+        </div>
+      </a>
+      <a class="card" href="job-detail.html">
+        <div class="card-row">
+          <div class="logo-square blue">KL</div>
+          <div style="flex:1">
+            <strong>UX-designer</strong>
+            <div class="tiny">Klarna • Stockholm • Hybrid</div>
+          </div>
+          <span class="chip">94% match</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="section-title">Pågående ansökningar</div>
+    <a class="card" href="application-detail.html">
+      <div class="card-row mb-12">
+        <div class="logo-square orange">IK</div>
+        <div style="flex:1">
+          <strong>Butiksmedarbetare</strong>
+          <div class="tiny">IKEA • Kungens Kurva</div>
+        </div>
+        <span class="chip brand dot">live</span>
+      </div>
+      <div class="progress"><i style="width:62%"></i></div>
+      <div class="spread mt-8"><span class="tiny">Steg 3 av 5 • Fyller formulär</span><span class="tiny">62%</span></div>
+    </a>
+  </div>
+
+  <nav class="tabbar">
+    <a href="dashboard.html" class="active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+      <span>Översikt</span>
+    </a>
+    <a href="jobs.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span>Jobb</span>
+    </a>
+    <a href="applications.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 3h4v13H4V7h4Z"/><path d="m9 13 2 2 4-4"/></svg>
+      <span>Ansökningar</span>
+    </a>
+    <a href="profiles.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      <span>Profiler</span>
+    </a>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

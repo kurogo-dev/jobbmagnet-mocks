@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Ansökningar • Jobbmagnet</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>9:41</span><span class="right"><span>••••</span><span>📶</span><span class="dot"></span></span></div>
+
+  <div class="appbar">
+    <a class="iconbtn" href="dashboard.html" aria-label="Hem">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+    </a>
+    <div class="title">Ansökningar</div>
+    <div style="width:44px"></div>
+  </div>
+
+  <div class="scroll container">
+    <div class="filters">
+      <button class="filter active">Alla • 7</button>
+      <button class="filter">Pågår • 2</button>
+      <button class="filter">Klara • 4</button>
+      <button class="filter">Misslyckade • 1</button>
+    </div>
+
+    <div class="section-title">Pågår nu</div>
+    <div class="list">
+      <a class="card" href="application-detail.html">
+        <div class="card-row mb-12">
+          <div class="logo-square green">SP</div>
+          <div style="flex:1">
+            <strong>Frontendutvecklare</strong>
+            <div class="tiny">Spotify Sverige AB • Stockholm</div>
+          </div>
+          <span class="chip brand dot">live</span>
+        </div>
+        <div class="progress"><i style="width:42%"></i></div>
+        <div class="spread mt-8">
+          <span class="tiny">Steg 2 av 5 • Förbereder profil</span>
+          <span class="tiny">42%</span>
+        </div>
+      </a>
+      <a class="card" href="application-detail.html">
+        <div class="card-row mb-12">
+          <div class="logo-square orange">IK</div>
+          <div style="flex:1">
+            <strong>Butiksmedarbetare</strong>
+            <div class="tiny">IKEA • Kungens Kurva</div>
+          </div>
+          <span class="chip brand dot">live</span>
+        </div>
+        <div class="progress"><i style="width:78%"></i></div>
+        <div class="spread mt-8">
+          <span class="tiny">Steg 4 av 5 • Granskar</span>
+          <span class="tiny">78%</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="section-title">Klara</div>
+    <div class="list">
+      <a class="card" href="application-detail.html">
+        <div class="card-row mb-8">
+          <div class="logo-square blue">KL</div>
+          <div style="flex:1">
+            <strong>UX-designer</strong>
+            <div class="tiny">Klarna • Stockholm</div>
+          </div>
+          <span class="chip ok dot">Skickad</span>
+        </div>
+        <div class="tiny">Skickad igår 14:22 • Kvitto sparat</div>
+      </a>
+      <a class="card" href="application-detail.html">
+        <div class="card-row mb-8">
+          <div class="logo-square purple">VO</div>
+          <div style="flex:1">
+            <strong>Mjukvaruingenjör, embedded</strong>
+            <div class="tiny">Volvo Cars • Gothenburg</div>
+          </div>
+          <span class="chip ok dot">Skickad</span>
+        </div>
+        <div class="tiny">Skickad 14 okt</div>
+      </a>
+      <a class="card" href="application-detail.html">
+        <div class="card-row mb-8">
+          <div class="logo-square pink">HM</div>
+          <div style="flex:1">
+            <strong>Visual Merchandiser</strong>
+            <div class="tiny">H&amp;M Group • Stockholm</div>
+          </div>
+          <span class="chip info dot">Intervju</span>
+        </div>
+        <div class="tiny">Inbjudan 10 okt</div>
+      </a>
+      <a class="card" href="application-detail.html">
+        <div class="card-row mb-8">
+          <div class="logo-square green">RE</div>
+          <div style="flex:1">
+            <strong>Sjuksköterska</strong>
+            <div class="tiny">Region Stockholm • Solna</div>
+          </div>
+          <span class="chip ok dot">Skickad</span>
+        </div>
+        <div class="tiny">Skickad 8 okt</div>
+      </a>
+    </div>
+
+    <div class="section-title">Misslyckade</div>
+    <a class="card" href="application-detail.html">
+      <div class="card-row mb-8">
+        <div class="logo-square dark">SE</div>
+        <div style="flex:1">
+          <strong>Backendutvecklare (Go)</strong>
+          <div class="tiny">Spotify • Stockholm</div>
+        </div>
+        <span class="chip warn dot">Avbruten</span>
+      </div>
+      <div class="tiny">Annonsen har gått ut innan vi hann skicka.</div>
+    </a>
+  </div>
+
+  <nav class="tabbar">
+    <a href="dashboard.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Översikt</span>
+    </a>
+    <a href="jobs.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Jobb</span>
+    </a>
+    <a href="applications.html" class="active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 3h4v13H4V7h4Z"/><path d="m9 13 2 2 4-4"/></svg><span>Ansökningar</span>
+    </a>
+    <a href="profiles.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profiler</span>
+    </a>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

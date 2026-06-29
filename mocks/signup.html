@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Skapa konto • Jobbmagnet</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>9:41</span><span class="right"><span>••••</span><span>📶</span><span class="dot"></span></span></div>
+
+  <div class="appbar">
+    <a class="iconbtn" href="landing.html" data-back aria-label="Tillbaka">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </a>
+    <div class="title">Skapa konto</div>
+    <div style="width:44px"></div>
+  </div>
+
+  <div class="scroll container" style="padding-bottom:24px">
+    <h1 class="mt-8">Kom igång på 30 sek</h1>
+    <p class="muted mt-8 mb-16">Skapa ett konto så vi kan ansöka åt dig när du tryckt på „Ansök“.</p>
+
+    <form onsubmit="event.preventDefault(); window.location.href='dashboard.html'">
+      <div class="field">
+        <label for="name">För- och efternamn</label>
+        <input id="name" class="input" type="text" autocomplete="name" placeholder="Erik Lindberg"/>
+      </div>
+      <div class="field">
+        <label for="email">E-post</label>
+        <input id="email" class="input" type="email" inputmode="email" autocomplete="email" placeholder="namn@exempel.se"/>
+      </div>
+      <div class="field">
+        <label for="pw">Lösenord</label>
+        <input id="pw" class="input" type="password" placeholder="Minst 8 tecken"/>
+        <div class="tiny mt-8" style="padding:0 4px">Använd minst 8 tecken med en siffra eller specialtecken.</div>
+      </div>
+      <label class="row gap-8 mb-16" style="font-size:14px;color:var(--text-2);align-items:flex-start">
+        <input type="checkbox" style="width:18px;height:18px;margin-top:2px"/>
+        <span>Jag godkänner <a class="text-link" href="#">villkoren</a> och <a class="text-link" href="#">integritetspolicyn</a>.</span>
+      </label>
+      <button class="btn btn-primary" type="submit">Skapa konto</button>
+    </form>
+
+    <p class="center mt-20" style="font-size:14px;color:var(--text-2)">Har du redan ett konto? <a class="text-link" href="login.html">Logga in</a></p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

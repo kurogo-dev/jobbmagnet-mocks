@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Auth-medveten navigation • Jobbmagnet</title>
+<link rel="stylesheet" href="styles.css"/>
+<style>
+  .navdemo{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--border)}
+  .navdemo .top{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--border)}
+  .navdemo .top .name{font-weight:800;font-size:15px;letter-spacing:-.01em}
+  .navdemo .top .logo{width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:flex;align-items:center;justify-content:center;color:#fff}
+  .navdemo .top .logo svg{width:14px;height:14px}
+  .navdemo .links{display:flex;flex-direction:column}
+  .navdemo .links a{display:flex;align-items:center;gap:10px;padding:12px 14px;color:var(--text);text-decoration:none;font-size:15px;font-weight:600;border-bottom:1px solid var(--border)}
+  .navdemo .links a:last-child{border-bottom:none}
+  .navdemo .links a svg{width:18px;height:18px;color:var(--text-3)}
+  .navdemo .links a.danger{color:var(--danger)}
+  .navdemo .links a.cta{background:var(--brand-soft);color:var(--brand-dark)}
+  .navdemo .tabbar-demo{display:grid;grid-template-columns:repeat(4,1fr);padding:6px 4px;border-top:1px solid var(--border);background:#fafbfd}
+  .navdemo .tabbar-demo span{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;font-weight:700;color:var(--text-3);padding:6px 2px}
+  .navdemo .tabbar-demo span svg{width:18px;height:18px}
+  .navdemo .tabbar-demo span.active{color:var(--brand)}
+  .legend{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--text-3);font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:0 4px;margin-bottom:6px}
+  .dotc{width:8px;height:8px;border-radius:999px;background:var(--brand)}
+  .dotc.green{background:#119a59}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>9:41</span><span class="right"><span>••••</span><span>📶</span><span class="dot"></span></span></div>
+
+  <div class="appbar solid">
+    <a class="iconbtn" href="index.html" data-back aria-label="Tillbaka">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </a>
+    <div class="title">Auth-medveten nav</div>
+    <div style="width:44px"></div>
+  </div>
+
+  <div class="scroll container">
+    <p class="muted mt-12 mb-16" style="font-size:14px">Navigationen anpassar sig efter om du är inloggad eller inte. Båda tillstånden visas här sida vid sida.</p>
+
+    <div class="legend"><span class="dotc"></span> Utloggad</div>
+    <div class="navdemo mb-16">
+      <div class="top">
+        <span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4v7a3 3 0 0 0 6 0V4h4v7a7 7 0 0 1-14 0V4Z" fill="currentColor"/></svg></span>
+        <span class="name">Jobbmagnet</span>
+        <div style="flex:1"></div>
+        <a href="login.html" class="text-link" style="font-size:14px">Logga in</a>
+      </div>
+      <div class="links">
+        <a href="landing.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+          Hem
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><path d="M15 12H3"/></svg>
+          Logga in
+        </a>
+        <a href="signup.html" class="cta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          Skapa konto
+        </a>
+      </div>
+    </div>
+
+    <div class="legend"><span class="dotc green"></span> Inloggad</div>
+    <div class="navdemo">
+      <div class="top">
+        <span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4v7a3 3 0 0 0 6 0V4h4v7a7 7 0 0 1-14 0V4Z" fill="currentColor"/></svg></span>
+        <span class="name">Jobbmagnet</span>
+        <div style="flex:1"></div>
+        <span class="avatar" style="width:24px;height:24px;font-size:10px">EL</span>
+      </div>
+      <div class="links">
+        <a href="dashboard.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+          Översikt
+        </a>
+        <a href="jobs.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          Jobb
+        </a>
+        <a href="applications.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 3h4v13H4V7h4Z"/><path d="m9 13 2 2 4-4"/></svg>
+          Ansökningar
+        </a>
+        <a href="profiles.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          Profiler
+        </a>
+        <a href="landing.html" class="danger">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 17l5-5-5-5"/><path d="M20 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/></svg>
+          Logga ut
+        </a>
+      </div>
+      <div class="tabbar-demo">
+        <span class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Översikt</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Jobb</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 3h4v13H4V7h4Z"/><path d="m9 13 2 2 4-4"/></svg>Ansök.</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profiler</span>
+      </div>
+    </div>
+
+    <p class="tiny center mt-16 mb-16" style="padding-bottom:24px">Logiken styrs av <code>/me</code>-endpointen i Fas 2. I mocken kan du följa båda flödena via landningssidan respektive översikten.</p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

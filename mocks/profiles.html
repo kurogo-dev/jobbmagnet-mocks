@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Profiler • Jobbmagnet</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>9:41</span><span class="right"><span>••••</span><span>📶</span><span class="dot"></span></span></div>
+
+  <div class="appbar">
+    <a class="iconbtn" href="dashboard.html" aria-label="Hem">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+    </a>
+    <div class="title">Profiler</div>
+    <a class="iconbtn" href="#" aria-label="Inställningar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+    </a>
+  </div>
+
+  <div class="scroll container">
+    <div class="card mt-8">
+      <div class="card-row">
+        <span class="avatar" style="width:48px;height:48px;font-size:18px">EL</span>
+        <div style="flex:1">
+          <strong>Erik Lindberg</strong>
+          <div class="tiny">erik.lindberg@gmail.com</div>
+        </div>
+        <a class="text-link" href="#">Ändra</a>
+      </div>
+    </div>
+
+    <div class="section-title">Ansökningsprofiler</div>
+    <p class="tiny" style="padding:0 4px;margin:-4px 0 10px">Välj vilken profil som ska användas när du trycker „Ansök“.</p>
+    <div class="list">
+      <a class="card" href="#" style="border:2px solid var(--brand)">
+        <div class="card-row mb-8">
+          <div class="logo-square green">FR</div>
+          <div style="flex:1">
+            <strong>Erik — Frontend</strong>
+            <div class="tiny">Aktiv för tech-roller</div>
+          </div>
+          <span class="chip brand">Standard</span>
+        </div>
+        <div class="chips">
+          <span class="chip">React</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">CSS</span>
+          <span class="chip">+4</span>
+        </div>
+      </a>
+      <a class="card" href="#">
+        <div class="card-row mb-8">
+          <div class="logo-square orange">UX</div>
+          <div style="flex:1">
+            <strong>Erik — Designer</strong>
+            <div class="tiny">För UX/UI-roller</div>
+          </div>
+          <a class="text-link" href="#" onclick="event.preventDefault()">Välj</a>
+        </div>
+        <div class="chips">
+          <span class="chip">Figma</span>
+          <span class="chip">Research</span>
+          <span class="chip">Prototyper</span>
+        </div>
+      </a>
+      <a class="card" href="#">
+        <div class="card-row mb-8">
+          <div class="logo-square blue">EX</div>
+          <div style="flex:1">
+            <strong>Erik — Extrajobb</strong>
+            <div class="tiny">För kväll/helg</div>
+          </div>
+          <a class="text-link" href="#" onclick="event.preventDefault()">Välj</a>
+        </div>
+        <div class="chips">
+          <span class="chip">Service</span>
+          <span class="chip">Butik</span>
+          <span class="chip">Café</span>
+        </div>
+      </a>
+      <a class="card" href="#" style="border:1px dashed var(--border);background:transparent">
+        <div class="row gap-12" style="justify-content:center;padding:6px 0">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          <strong>Skapa ny profil</strong>
+        </div>
+      </a>
+    </div>
+
+    <div class="section-title">Konto</div>
+    <div class="card" style="padding:0">
+      <a href="#" class="row gap-12" style="padding:14px;color:var(--text);text-decoration:none;align-items:center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
+        <span style="flex:1">Notiser</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+      </a>
+      <div style="height:1px;background:var(--border);margin:0 14px"></div>
+      <a href="#" class="row gap-12" style="padding:14px;color:var(--text);text-decoration:none;align-items:center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span style="flex:1">E-postinställningar</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+      </a>
+      <div style="height:1px;background:var(--border);margin:0 14px"></div>
+      <a href="#" class="row gap-12" style="padding:14px;color:var(--text);text-decoration:none;align-items:center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
+        <span style="flex:1">Integritet &amp; data</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+      </a>
+    </div>
+
+    <a class="btn btn-secondary mt-16" href="landing.html" style="color:var(--danger)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 17l5-5-5-5"/><path d="M20 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/></svg>
+      Logga ut
+    </a>
+  </div>
+
+  <nav class="tabbar">
+    <a href="dashboard.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Översikt</span>
+    </a>
+    <a href="jobs.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Jobb</span>
+    </a>
+    <a href="applications.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 3h4v13H4V7h4Z"/><path d="m9 13 2 2 4-4"/></svg><span>Ansökningar</span>
+    </a>
+    <a href="profiles.html" class="active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profiler</span>
+    </a>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
