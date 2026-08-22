@@ -163,6 +163,8 @@ h3{font-size:17px;font-weight:700}
 .btn-secondary{background:#fff;color:var(--text);border:1px solid var(--border)}
 .btn-secondary:active{background:var(--surface-2)}
 .btn-ghost{background:transparent;color:var(--brand);font-weight:700}
+.btn-danger{background:#fff;color:var(--danger);border:1px solid var(--danger);font-weight:700}
+.btn-danger:active{background:#fff5f3}
 .btn svg{width:20px;height:20px}
 
 /* Inputs */
